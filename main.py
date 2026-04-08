@@ -1,8 +1,10 @@
 import os
+import argparse
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-import argparse
+from prompts import *
+from config import model_name
 
 load_dotenv()
 api_key = os.environ.get("GEMINI_API_KEY")
@@ -21,12 +23,32 @@ messages = [types.Content(role="user", parts=[types.Part(text=args.user_prompt)]
 client = genai.Client(api_key=api_key)
 
 response = client.models.generate_content(
-    model='gemini-2.5-flash', contents=messages
-    )
+    model=model_name, 
+    contents=messages,
+    config=types.GenerateContentConfig(
+        tools=[available_functions], system_instruction=system_prompt
+    ),
+)
 
 if response.usage_metadata is None:
     raise RuntimeError("failed API request")
 elif args.verbose:
     print(f"User prompt: {args.user_prompt}\nPrompt tokens: {response.usage_metadata.prompt_token_count}\nResponse tokens: {response.usage_metadata.candidates_token_count}")
 
-print(response.text)
+if response.function_calls is not None:
+    func_result_list = []
+    for func_call in response.function_calls:
+        print(f"Calling function: {func_call.name}({func_call.args})")
+
+        func_call_result = call_function(func_call, args.verbose)
+        if len(func_call_result.parts) < 1:
+            raise Exception("empty .parts list")
+        if func_call_result.parts[0].function_response is None:
+            raise Exception
+        if func_call_result.parts[0].function_response.response is None:
+            raise Exception
+        func_result_list.append(func_call_result.parts[0])
+        if args.verbose:
+            print(f"-> {func_call_result.parts[0].function_response.response}")
+else:
+    print(response.text)
