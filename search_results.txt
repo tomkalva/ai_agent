@@ -1,0 +1,759 @@
+Searching for 'World':
+File: ./test_file.txt
+  Line 1: Hello World!
+  Line 3: Another line with World.
+File: ./calculator/search_in_files.py
+  Line 49:     test_file_content = "Hello World!\nThis is a test.\nAnother line with World."
+  Line 55:         output_f.write("Searching for 'World':\n")
+  Line 56:         results = search_in_files(query="World")
+File: ./.venv/lib/python3.13/site-packages/google/genai/types.py
+  Line 769:     user_content = UserContent(Part.from_bytes(data=b"Hello, World!",
+  Line 799:     model_content = ModelContent(Part.from_bytes(data=b"Hello, World!",
+
+Searching for 'test' in 'test_file.txt':
+File: ./test_run_python_file.py
+  Line 5: print(run_python_file("calculator", "tests.py"))
+File: ./test_file.txt
+  Line 2: This is a test.
+File: ./.git/hooks/pre-applypatch.sample
+  Line 13: test -x "$precommit" && exec "$precommit" ${1+"$@"}
+File: ./.git/hooks/prepare-commit-msg.sample
+  Line 39: # if test -z "$COMMIT_SOURCE"
+File: ./.git/hooks/sendemail-validate.sample
+  Line 48: if test "$GIT_SENDEMAIL_FILE_COUNTER" = 1
+  Line 72: if test "$GIT_SENDEMAIL_FILE_COUNTER" = "$GIT_SENDEMAIL_FILE_TOTAL"
+File: ./.git/hooks/pre-merge-commit.sample
+  Line 11: test -x "$GIT_DIR/hooks/pre-commit" &&
+File: ./.git/hooks/pre-receive.sample
+  Line 9: if test -n "$GIT_PUSH_OPTION_COUNT"
+  Line 12: 	while test "$i" -lt "$GIT_PUSH_OPTION_COUNT"
+File: ./.git/hooks/pre-rebase.sample
+  Line 20: if test "$#" = 2
+  Line 47: if test -z "$not_in_master"
+  Line 56: if test "$only_next_1" = "$only_next_2"
+  Line 59: 	if test -z "$not_in_topic"
+  Line 107:  * Whenever you need to test or publish your changes to topic
+File: ./.git/hooks/commit-msg.sample
+  Line 20: test "" = "$(grep '^Signed-off-by: ' "$1" |
+File: ./.git/hooks/pre-commit.sample
+  Line 31: 	test $(git diff-index --cached --name-only --diff-filter=A -z $against |
+File: ./.git/hooks/pre-push.sample
+  Line 29: 	if test "$local_oid" = "$zero"
+  Line 34: 		if test "$remote_oid" = "$zero"
+  Line 45: 		if test -n "$commit"
+File: ./.git/hooks/applypatch-msg.sample
+  Line 14: test -x "$commitmsg" && exec "$commitmsg" ${1+"$@"}
+File: ./calculator/tests.py
+  Line 1: # calculator/tests.py
+  Line 3: import unittest
+  Line 7: class TestCalculator(unittest.TestCase):
+  Line 11:     def test_addition(self):
+  Line 15:     def test_subtraction(self):
+  Line 19:     def test_multiplication(self):
+  Line 23:     def test_division(self):
+  Line 27:     def test_nested_expression(self):
+  Line 31:     def test_complex_expression(self):
+  Line 35:     def test_empty_expression(self):
+  Line 39:     def test_invalid_operator(self):
+  Line 43:     def test_not_enough_operands(self):
+  Line 49:     unittest.main()
+File: ./calculator/search_in_files.py
+  Line 48:     # Create a dummy file for testing using standard Python file operations
+  Line 49:     test_file_content = "Hello World!\nThis is a test.\nAnother line with World."
+  Line 50:     with open("test_file.txt", 'w', encoding='utf-8') as f:
+  Line 51:         f.write(test_file_content)
+  Line 62:         output_f.write("\nSearching for 'test' in 'test_file.txt':\n")
+  Line 63:         results = search_in_files(query="test", path=".")
+File: ./.venv/bin/activate.csh
+  Line 29: alias deactivate 'test $?_OLD_VIRTUAL_PATH != 0 && setenv PATH "$_OLD_VIRTUAL_PATH:q" && unset _OLD_VIRTUAL_PATH; rehash; test $?_OLD_VIRTUAL_PROMPT != 0 && set prompt="$_OLD_VIRTUAL_PROMPT:q" && unset _OLD_VIRTUAL_PROMPT; unsetenv VIRTUAL_ENV; unsetenv VIRTUAL_ENV_PROMPT; test "\!:*" != "nondestructive" && unalias deactivate && unalias pydoc'
+File: ./.venv/bin/activate.fish
+  Line 40:     if test -n "$_OLD_VIRTUAL_PATH"
+  Line 42:         if test (string sub -s 1 -l 1 $FISH_VERSION) -lt 3
+  Line 50:     if test -n "$_OLD_VIRTUAL_PYTHONHOME"
+  Line 55:     if test -n "$_OLD_FISH_PROMPT_OVERRIDE"
+  Line 70:     if test "$argv[1]" != 'nondestructive'
+  Line 85: if test (string sub -s 1 -l 1 $FISH_VERSION) -lt 3
+  Line 94: if test -n 'ai_agent'
+  Line 110: if test -z "$VIRTUAL_ENV_DISABLE_PROMPT"
+File: ./.venv/lib/python3.13/site-packages/typing_extensions.py
+  Line 3613:         # on the latest versions of CPython
+  Line 3982:             # "class funclike" from Lib/test/test_inspect... on and on it goes.
+File: ./.venv/lib/python3.13/site-packages/pydantic/color.py
+  Line 74:     'See https://docs.pydantic.dev/latest/api/pydantic_extra_types_color/.',
+File: ./.venv/lib/python3.13/site-packages/pydantic/version.py
+  Line 17: [specification]: https://packaging.python.org/en/latest/specifications/version-specifiers/
+File: ./.venv/lib/python3.13/site-packages/pydantic/fields.py
+  Line 481:         ```python {test="skip" lint="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/config.py
+  Line 694:     ```python {test="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/mypy.py
+  Line 168:         if 'debug_dataclass_transform' is set to True', for testing purposes.
+  Line 186:             of `ModelMetaclass` for testing purposes.
+  Line 956:                     # See https://github.com/pydantic/pydantic/issues/5191 to hit this branch for test coverage
+  Line 1249:     # Can't think of a good way to test this, but I confirmed it renders as desired by adding to a non-error path
+File: ./.venv/lib/python3.13/site-packages/pydantic/type_adapter.py
+  Line 145:         ```python {test="skip" title="b.py"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/types.py
+  Line 1916:     'See https://docs.pydantic.dev/latest/api/pydantic_extra_types_payment/#pydantic_extra_types.payment.PaymentCardNumber.',
+File: ./.venv/lib/python3.13/site-packages/pydantic/main.py
+  Line 248:         # `__tracebackhide__` tells pytest and some other tools to omit this function from tracebacks
+  Line 255:                 'See the `model_validator` docs (https://docs.pydantic.dev/latest/concepts/validators/#model-validators) for more details.',
+  Line 707:         # `__tracebackhide__` tells pytest and some other tools to omit this function from tracebacks
+  Line 757:         # `__tracebackhide__` tells pytest and some other tools to omit this function from tracebacks
+  Line 795:         # `__tracebackhide__` tells pytest and some other tools to omit this function from tracebacks
+  Line 1507:         ```python {test="skip" lint="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/_migration.py
+  Line 298:                 'See the migration guide for more details: https://docs.pydantic.dev/latest/migration/',
+File: ./.venv/lib/python3.13/site-packages/pydantic/v1/typing.py
+  Line 475: test_type = NewType('test_type', str)
+  Line 482:     return isinstance(type_, test_type.__class__) and hasattr(type_, '__supertype__')  # type: ignore
+File: ./.venv/lib/python3.13/site-packages/pydantic/v1/utils.py
+  Line 205:     :param identifier: The identifier to test.
+  Line 685:         return obj  # fastest case: obj is immutable and not collection therefore will not be copied anyway
+  Line 744:     https://mypy.readthedocs.io/en/latest/literal_types.html#exhaustive-checks
+File: ./.venv/lib/python3.13/site-packages/pydantic/v1/_hypothesis_plugin.py
+  Line 4: This enables fully-automatic generation of test data for most Pydantic classes.
+  Line 10: https://hypothesis.readthedocs.io/en/latest/strategies.html#registering-strategies-via-setuptools-entry-points
+  Line 11: https://hypothesis.readthedocs.io/en/latest/data.html#hypothesis.strategies.register_type_strategy
+  Line 12: https://hypothesis.readthedocs.io/en/latest/strategies.html#interaction-with-pytest-cov
+File: ./.venv/lib/python3.13/site-packages/pydantic/v1/mypy.py
+  Line 162:         if 'debug_dataclass_transform' is set to True', for testing purposes.
+  Line 554:                     # See https://github.com/pydantic/pydantic/issues/5191 to hit this branch for test coverage
+  Line 809:     # Can't think of a good way to test this, but I confirmed it renders as desired by adding to a non-error path
+File: ./.venv/lib/python3.13/site-packages/pydantic/v1/validators.py
+  Line 137:     # 1. update to the latest patch release of python once released, 2. use a different JSON library like ujson
+  Line 486:     # In some cases the set value and checked value can indeed be different (see `test_literal_validator_str_enum`)
+File: ./.venv/lib/python3.13/site-packages/pydantic/plugin/_loader.py
+  Line 25:     Inspired by: https://github.com/pytest-dev/pluggy/blob/1.3.0/src/pluggy/_manager.py#L376-L402
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_validators.py
+  Line 267:     See tests/test_types.py::test_annotated_metadata_any_order for some context.
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_dataclasses.py
+  Line 242:     ```python {test="skip" lint="skip"}
+  Line 265:     ```python {test="skip" lint="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_utils.py
+  Line 77:     ```python {test="skip" lint="skip"}
+  Line 124:     :param identifier: The identifier to test.
+  Line 345:         return obj  # fastest case: obj is immutable and not collection therefore will not be copied anyway
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_generate_schema.py
+  Line 2773:         # and references are encountered. See the `test_deferred_discriminated_union_and_references()` test.
+  Line 2801:                 # gather result (e.g. when using the `Sequence` type -- see `test_sequence_discriminated_union()`).
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_config.py
+  Line 36:     # all annotations are copied directly from ConfigDict, and should be kept up to date, a test will fail if they
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_namespace_utils.py
+  Line 35:     ```python {lint="skip" test="skip"}
+  Line 77:         ```python {lint="skip" test="skip"}
+  Line 167:             ```python {lint="skip" test="skip"}
+  Line 187:         ```python {lint="skip" test="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_typing_extra.py
+  Line 35: # As per https://typing-extensions.readthedocs.io/en/latest/#runtime-use-of-types,
+  Line 48:     ```python {test="skip" lint="skip"}
+  Line 70:     ```python {test="skip" lint="skip"}
+  Line 83:     ```python {test="skip" lint="skip"}
+  Line 146:     ```python {test="skip" lint="skip"}
+  Line 165:     ```python {test="skip" lint="skip"}
+  Line 220:     ```python {lint="skip" test="skip"}
+File: ./.venv/lib/python3.13/site-packages/pydantic/_internal/_generics.py
+  Line 349:         ```python {test="skip" lint="skip"}
+  Line 383:                 # https://typing.python.org/en/latest/spec/generics.html#type-parameters-as-parameters-to-generics
+File: ./.venv/lib/python3.13/site-packages/annotated_types/test_cases.py
+  Line 17:     A test case for `annotated_types`.
+File: ./.venv/lib/python3.13/site-packages/charset_normalizer-3.4.7.dist-info/METADATA
+  Line 91: | `Supported Encoding`                             |                      99                       | [99](https://charset-normalizer.readthedocs.io/en/latest/user/support.html#supported-encodings) |                       40                        |
+  Line 99: [^2]: Chardet 7.0+ was relicensed from LGPL-2.1 to MIT following an AI-assisted rewrite. This relicensing is disputed on two independent grounds: **(a)** the original author [contests](https://github.com/chardet/chardet/issues/327) that the maintainer had the right to relicense, arguing the rewrite is a derivative work of the LGPL-licensed codebase since it was not a clean room implementation; **(b)** the copyright claim itself is [questionable](https://github.com/chardet/chardet/issues/334) given the code was primarily generated by an LLM, and AI-generated output may not be copyrightable under most jurisdictions. Either issue alone could undermine the MIT license. Beyond licensing, the rewrite raises questions about responsible use of AI in open source: key architectural ideas pioneered by charset-normalizer - notably decode-first validity filtering (our foundational approach since v1) and encoding pairwise similarity with the same algorithm and threshold — surfaced in chardet 7 without acknowledgment. The project also imported test files from charset-normalizer to train and benchmark against it, then claimed superior accuracy on those very files. Charset-normalizer has always been MIT-licensed, encoding-agnostic by design, and built on a verifiable human-authored history.
+  Line 232: See the docs for advanced usage : [readthedocs.io](https://charset-normalizer.readthedocs.io/en/latest/)
+  Line 359: - Restore ` multiple.intoto.jsonl` in GitHub releases in addition to individual attestation file per wheel.
+  Line 402: - `bin/integration.py` and `bin/serve.py` in favor of downstream integration test (see noxfile).
+  Line 447: - (internal) Unicode code blocks in constants are updated using the latest v15.0.0 definition to improve detection
+  Line 623: - Remove and replace SRTs from assets / tests (PR #139)
+  Line 739: - Dropping nose test framework in favor of the maintained pytest.
+File: ./.venv/lib/python3.13/site-packages/anyio-4.13.0.dist-info/METADATA
+  Line 7: Project-URL: Documentation, https://anyio.readthedocs.io/en/latest/
+  Line 32: .. image:: https://github.com/agronholm/anyio/actions/workflows/test.yml/badge.svg
+  Line 33:   :target: https://github.com/agronholm/anyio/actions/workflows/test.yml
+  Line 38: .. image:: https://readthedocs.org/projects/anyio/badge/?version=latest
+  Line 39:   :target: https://anyio.readthedocs.io/en/latest/?badge=latest
+  Line 87: AnyIO also comes with its own pytest_ plugin which also supports asynchronous fixtures.
+  Line 95: .. _pytest: https://docs.pytest.org/en/latest/
+File: ./.venv/lib/python3.13/site-packages/anyio-4.13.0.dist-info/entry_points.txt
+  Line 1: [pytest11]
+  Line 2: anyio = anyio.pytest_plugin
+File: ./.venv/lib/python3.13/site-packages/anyio-4.13.0.dist-info/RECORD
+  Line 27: anyio/_core/_testing.py,sha256=u7MPqGXwpTxqI7hclSdNA30z2GH1Nw258uwKvy_RfBg,2340
+  Line 36: anyio/abc/_testing.py,sha256=tBJUzkSfOXJw23fe8qSJ03kJlShOYjjaEyFB6k6MYT8,1821
+  Line 41: anyio/pytest_plugin.py,sha256=t6h4KJstqIxfxwTZ1YO8vpUVuB99nfCLltn0NHfatHo,12775
+File: ./.venv/lib/python3.13/site-packages/pydantic-2.12.5.dist-info/METADATA
+  Line 9: Project-URL: Changelog, https://docs.pydantic.dev/latest/changelog/
+  Line 52: [![Pydantic v2](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/pydantic/pydantic/main/docs/badge/v2.json)](https://docs.pydantic.dev/latest/contributing/#badges)
+  Line 53: [![llms.txt](https://img.shields.io/badge/llms.txt-green)](https://docs.pydantic.dev/latest/llms.txt)
+  Line 71: [`1.10.X-fixes` git branch](https://github.com/pydantic/pydantic/tree/1.10.X-fixes). Pydantic V2 also ships with the latest version of Pydantic V1 built in so that you can incrementally upgrade your code base and projects: `from pydantic import v1 as pydantic_v1`.
+  Line 137: of the [`AnyUrl` and Dsn types](https://docs.pydantic.dev/latest/api/networks/).
+  Line 148:   of the [`AnyUrl` and Dsn types](https://docs.pydantic.dev/latest/api/networks/) by [@davidhewitt](https://github.com/davidhewitt) in
+  Line 170: [*after* model validator](https://docs.pydantic.dev/latest/concepts/validators/#model-validators) function signatures.
+  Line 175: * Add [`FieldInfo.asdict()`](https://docs.pydantic.dev/latest/api/fields/#pydantic.fields.FieldInfo.asdict) method, improve documentation around `FieldInfo` by [@Viicos](https://github.com/Viicos) in [#12411](https://github.com/pydantic/pydantic/pull/12411).
+  Line 177:   *not* a supported pattern. Instead, please refer to the [added example](https://docs.pydantic.dev/latest/examples/dynamic_models/) in the documentation.
+  Line 288: * Add test to prevent regression with Pydantic models used as annotated metadata by [@Viicos](https://github.com/Viicos) in [#12133](https://github.com/pydantic/pydantic/pull/12133)
+  Line 321: * Only support the latest Mypy version by [@Viicos](https://github.com/Viicos) in [#11832](https://github.com/pydantic/pydantic/pull/11832)
+  Line 692: * Re-enable memray related tests on Python 3.12+ by [@Viicos](https://github.com/Viicos) in [#11191](https://github.com/pydantic/pydantic/pull/11191)
+  Line 730: * Add validation tests for `_internal/_validators.py` by [@tkasuz](https://github.com/tkasuz) in [#10763](https://github.com/pydantic/pydantic/pull/10763)
+  Line 733: * Re-enable all FastAPI tests by [@tamird](https://github.com/tamird) in [#10948](https://github.com/pydantic/pydantic/pull/10948)
+  Line 739: * Add FastAPI and SQLModel to third-party tests by [@sydney-runkle](https://github.com/sydney-runkle) in [#11044](https://github.com/pydantic/pydantic/pull/11044)
+  Line 740: * Fix conditional expressions syntax for third-party tests by [@Viicos](https://github.com/Viicos) in [#11162](https://github.com/pydantic/pydantic/pull/11162)
+  Line 741: * Move FastAPI tests to third-party workflow by [@Viicos](https://github.com/Viicos) in [#11164](https://github.com/pydantic/pydantic/pull/11164)
+  Line 745: * Add pandera third-party tests by [@Viicos](https://github.com/Viicos) in [#11193](https://github.com/pydantic/pydantic/pull/11193)
+  Line 746: * Add ODMantic third-party tests by [@sydney-runkle](https://github.com/sydney-runkle) in [#11197](https://github.com/pydantic/pydantic/pull/11197)
+  Line 750: * Re-enable Beanie third-party tests by [@Viicos](https://github.com/Viicos) in [#11214](https://github.com/pydantic/pydantic/pull/11214)
+File: ./.venv/lib/python3.13/site-packages/h11-0.16.0.dist-info/METADATA
+  Line 40:    :alt: Automated test status
+  Line 46: .. image:: https://readthedocs.org/projects/h11/badge/?version=latest
+  Line 47:    :target: http://h11.readthedocs.io/en/latest/?badge=latest
+  Line 110: <https://curio.readthedocs.io/en/latest/tutorial.html>`__ and `Trio
+  Line 121: feature complete and has an exhaustive test-suite and complete docs,
+  Line 146: It has a test suite with 100.0% coverage for both statements and
+  Line 149: Currently it supports Python 3 (testing on 3.8-3.12) and PyPy 3.
+File: ./.venv/lib/python3.13/site-packages/charset_normalizer/api.py
+  Line 41: # testing them first costs negligible time for non-CJK files.
+  Line 176:     tested: set[str] = set()
+  Line 177:     tested_but_hard_failure: list[str] = []
+  Line 178:     tested_but_soft_failure: list[str] = []
+  Line 187:     # When a definitive result (chaos=0.0 and good coherence) is found after testing
+  Line 245:         if encoding_iana in tested:
+  Line 248:         tested.add(encoding_iana)
+  Line 259:                 "Encoding %s won't be tested as-is because it require a BOM. Will try some sub-encoder LE/BE.",
+  Line 266:                 "Encoding %s won't be tested as-is because detection is unreliable without BOM/SIG.",
+  Line 301:         # after testing the prioritized encodings, skip encodings that target
+  Line 321:         # single-byte encodings that pass chaos probing. This avoids testing the
+  Line 390:             tested_but_hard_failure.append(encoding_iana)
+  Line 467:                         and (specified_encoding is None or specified_encoding in tested)
+  Line 468:                         and "ascii" in tested
+  Line 469:                         and "utf_8" in tested
+  Line 484:                     tested_but_soft_failure.append(encoding_iana)
+  Line 566:         # Only if initial MD tests passes
+  Line 581:                 tested_but_hard_failure.append(encoding_iana)
+  Line 586:             tested_but_soft_failure.append(encoding_iana)
+  Line 706:         # tested. For example, iso8859_4 (mess=0%) should not be skipped just because
+  Line 734:             and (specified_encoding is None or specified_encoding in tested)
+  Line 735:             and "ascii" in tested
+  Line 736:             and "utf_8" in tested
+  Line 749:         # Once we find a result with good coherence (>= 0.5) after testing the
+  Line 762:             if best_coherence >= 0.5 and "ascii" in tested and "utf_8" in tested:
+  Line 795:             and "ascii" in tested
+  Line 796:             and "utf_8" in tested
+File: ./.venv/lib/python3.13/site-packages/h11/_abnf.py
+  Line 2: # formatting, and then convert to bytestrings when compiling the final re
+File: ./.venv/lib/python3.13/site-packages/h11/_headers.py
+  Line 65: # where all entries are bytestrings, names are lowercase and have no
+  Line 66: # leading/trailing whitespace, and values are bytestrings with no
+File: ./.venv/lib/python3.13/site-packages/pydantic_core-2.41.5.dist-info/METADATA
+  Line 48: See [`tests/benchmarks/`](./tests/benchmarks/) for details.
+  Line 133: This runs a full development cycle: formatting, building, linting, and testing
+  Line 142: make test         # to run the tests
+  Line 143: make testcov      # to run the tests and generate a coverage report
+  Line 146: make all          # to run to run build-dev + format + lint + test
+  Line 153: * [`tests/`](./tests) - Comprehensive usage examples
+  Line 161: Once that is built, you can profile pytest benchmarks with (e.g.):
+  Line 164: flamegraph -- pytest tests/benchmarks/test_micro_benchmarks.py -k test_list_of_ints_core_py --benchmark-enable
+  Line 178: 9. Go to https://pypi.org/project/pydantic-core/ and ensure that the latest release is published.
+File: ./.venv/lib/python3.13/site-packages/httpcore-1.0.9.dist-info/METADATA
+  Line 320: Some of the lower-level API design also makes the components more easily testable in isolation, and the package now has 100% test coverage.
+  Line 378: - More resiliant testing for closed connections. (Pull #311)
+File: ./.venv/lib/python3.13/site-packages/cffi-2.0.0.dist-info/METADATA
+  Line 9: Project-URL: Changelog, https://cffi.readthedocs.io/en/latest/whatsnew.html
+  Line 33: [![Read the Docs](https://img.shields.io/badge/docs-latest-blue.svg)][Documentation]
+  Line 62: After `git clone` or `wget && tar`, we will get a directory called `cffi` or `cffi-x.x.x`. we call it `repo-directory`. To run tests under CPython, run the following in the `repo-directory`:
+  Line 64:     pip install pytest
+  Line 66:     pytest src/c/ testing/
+File: ./.venv/lib/python3.13/site-packages/urllib3-2.6.3.dist-info/METADATA
+  Line 55:   <a href="https://urllib3.readthedocs.io"><img alt="Documentation Status" src="https://readthedocs.org/projects/urllib3/badge/?version=latest" /></a><br>
+  Line 72: - 100% test coverage.
+  Line 90: Alternatively, you can grab the latest source code from [GitHub](https://github.com/urllib3/urllib3):
+  Line 123: [contributing documentation](https://urllib3.readthedocs.io/en/latest/contributing.html)
+  Line 153: development](https://urllib3.readthedocs.io/en/latest/sponsors.html).
+File: ./.venv/lib/python3.13/site-packages/pyasn1/error.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/debug.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/compat/integer.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/streaming.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/der/decoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/der/encoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/cer/decoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/cer/encoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/native/decoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/native/encoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/ber/decoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+  Line 1372:             # TODO: Seems not to be tested
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/ber/eoo.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/codec/ber/encoder.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/useful.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/namedval.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/error.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/univ.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+  Line 2039:         operations (e.g. defining or testing the structure of the data). Most
+  Line 2650:         operations (e.g. defining or testing the structure of the data). Most
+  Line 3206:         operations (e.g. defining or testing the structure of the data). Most
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/opentype.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/tagmap.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/base.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+  Line 338:         operations (e.g. defining or testing the structure of the data). Most
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/char.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/constraint.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+  Line 32:             self._testValue(value, idx)
+  Line 77:     def _testValue(self, value, idx):
+  Line 139:     def _testValue(self, value, idx):
+  Line 194:     def _testValue(self, value, idx):
+  Line 238:     def _testValue(self, value, idx):
+  Line 312:     def _testValue(self, value, idx):
+  Line 397:     def _testValue(self, value, idx):
+  Line 429:     def _testValue(self, value, idx):
+  Line 462:     def _testValue(self, value, idx):
+  Line 539:     def _testValue(self, value, idx):
+  Line 551:     def _testValue(self, value, idx):
+  Line 610:     def _testValue(self, value, idx):
+  Line 690:     def _testValue(self, value, idx):
+  Line 734:     def _testValue(self, value, idx):
+  Line 749: # add tests for type check
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/tag.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/pyasn1/type/namedtype.py
+  Line 5: # License: https://pyasn1.readthedocs.io/en/latest/license.html
+File: ./.venv/lib/python3.13/site-packages/google_auth-2.49.1.dist-info/METADATA
+  Line 45: Provides-Extra: testing
+  Line 46: Requires-Dist: grpcio; extra == "testing"
+  Line 47: Requires-Dist: flask; extra == "testing"
+  Line 48: Requires-Dist: freezegun; extra == "testing"
+  Line 49: Requires-Dist: pyjwt>=2.0; extra == "testing"
+  Line 50: Requires-Dist: pytest; extra == "testing"
+  Line 51: Requires-Dist: pytest-cov; extra == "testing"
+  Line 52: Requires-Dist: pytest-localserver; extra == "testing"
+  Line 53: Requires-Dist: pyopenssl>=20.0.0; extra == "testing"
+  Line 54: Requires-Dist: pyu2f>=0.1.5; extra == "testing"
+  Line 55: Requires-Dist: responses; extra == "testing"
+  Line 56: Requires-Dist: urllib3; extra == "testing"
+  Line 57: Requires-Dist: packaging; extra == "testing"
+  Line 58: Requires-Dist: aiohttp<4.0.0,>=3.6.2; extra == "testing"
+  Line 59: Requires-Dist: requests<3.0.0,>=2.20.0; extra == "testing"
+  Line 60: Requires-Dist: aioresponses; extra == "testing"
+  Line 61: Requires-Dist: pytest-asyncio; extra == "testing"
+  Line 62: Requires-Dist: pyopenssl<24.3.0; extra == "testing"
+  Line 63: Requires-Dist: aiohttp<3.10.0; extra == "testing"
+  Line 115: .. _`cryptography`: https://cryptography.io/en/latest/
+  Line 150: Google Auth Python Library has usage and reference documentation at https://googleapis.dev/python/google-auth/latest/index.html.
+File: ./.venv/lib/python3.13/site-packages/cryptography/hazmat/bindings/_rust/test_support.pyi
+  Line 16: def test_parse_certificate(data: bytes) -> TestCertificate: ...
+File: ./.venv/lib/python3.13/site-packages/cryptography/hazmat/backends/openssl/backend.py
+  Line 187:             # since we don't do that in the tests and this method is
+File: ./.venv/lib/python3.13/site-packages/cryptography/hazmat/decrepit/ciphers/algorithms.py
+  Line 43: # Not actually supported, marker for tests
+File: ./.venv/lib/python3.13/site-packages/cryptography/hazmat/primitives/kdf/scrypt.py
+  Line 12: # This is used by the scrypt tests to skip tests that require more memory
+File: ./.venv/lib/python3.13/site-packages/python_dotenv-1.1.0.dist-info/METADATA
+  Line 286: [build_status_badge]: https://github.com/theskumar/python-dotenv/actions/workflows/test.yml/badge.svg
+  Line 287: [build_status_link]: https://github.com/theskumar/python-dotenv/actions/workflows/test.yml
+  Line 321: * Use pathlib.Path in tests ([#466] by [@eumiro])
+  Line 347: * Fix IPython test warning about deprecated `magic` (#440 by [@bbc2])
+  Line 425: - Fixed tests for build environments relying on `PYTHONPATH` (#318 by [@befeleme]).
+  Line 565: -   Add tests for docs ([@Flimm])
+  Line 637: -   Improved test coverage.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_synchronization.py
+  Line 24:     # See https://sniffio.readthedocs.io/en/latest/
+File: ./.venv/lib/python3.13/site-packages/httpcore/_async/http11.py
+  Line 310:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_async/http2.py
+  Line 548:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_async/connection.py
+  Line 211:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_sync/http11.py
+  Line 310:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_sync/http2.py
+  Line 548:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/httpcore/_sync/connection.py
+  Line 211:     # useful for testing or working with connection instances directly.
+File: ./.venv/lib/python3.13/site-packages/pyasn1_modules/rfc6482.py
+  Line 55: class RouteOriginAttestation(univ.Sequence):
+  Line 71:     id_ct_routeOriginAuthz: RouteOriginAttestation(),
+File: ./.venv/lib/python3.13/site-packages/anyio/__init__.py
+  Line 82: from ._core._testing import TaskInfo as TaskInfo
+  Line 83: from ._core._testing import get_current_task as get_current_task
+  Line 84: from ._core._testing import get_running_tasks as get_running_tasks
+  Line 85: from ._core._testing import wait_all_tasks_blocked as wait_all_tasks_blocked
+File: ./.venv/lib/python3.13/site-packages/anyio/pytest_plugin.py
+  Line 11: import pytest
+  Line 12: from _pytest.fixtures import FuncFixtureInfo, SubRequest
+  Line 13: from _pytest.outcomes import Exit
+  Line 14: from _pytest.python import CallSpec2
+  Line 15: from _pytest.scope import Scope
+  Line 61:             asynclib.create_test_runner(backend_options)
+  Line 75: def pytest_addoption(parser: pytest.Parser) -> None:
+  Line 83: def pytest_configure(config: pytest.Config) -> None:
+  Line 86:         "anyio: mark the (coroutine function) test to be run asynchronously via anyio.",
+  Line 94:             pytest.PytestConfigWarning(
+  Line 95:                 "AnyIO auto mode has been enabled together with pytest-asyncio auto "
+  Line 102: @pytest.hookimpl(hookwrapper=True)
+  Line 103: def pytest_fixture_setup(fixturedef: Any, request: Any) -> Generator[Any]:
+  Line 151: @pytest.hookimpl(tryfirst=True)
+  Line 152: def pytest_pycollect_makeitem(
+  Line 153:     collector: pytest.Module | pytest.Class, name: str, obj: object
+  Line 155:     if collector.istestfunction(obj, name):
+  Line 156:         inner_func = obj.hypothesis.inner_test if hasattr(obj, "hypothesis") else obj
+  Line 160:             own_markers = getattr(obj, "pytestmark", ())
+  Line 166:                 pytest.mark.usefixtures("anyio_backend")(obj)
+  Line 169: def pytest_collection_finish(session: pytest.Session) -> None:
+  Line 172:             isinstance(item, pytest.Function)
+  Line 184:                 if "_arg2scope" in cs_fields:  # pytest >= 8
+  Line 192:                 else:  # pytest 7.x
+  Line 213:                 new_item = pytest.Function.from_parent(
+  Line 227: @pytest.hookimpl(tryfirst=True)
+  Line 228: def pytest_pyfunc_call(pyfuncitem: Any) -> bool | None:
+  Line 231:             runner.run_test(original_func, kwargs)
+  Line 238:             # Wrap the inner test function unless it's already wrapped
+  Line 239:             original_func = pyfuncitem.obj.hypothesis.inner_test
+  Line 242:                     pyfuncitem.obj.hypothesis.inner_test = run_with_hypothesis
+  Line 248:             testargs = {arg: funcargs[arg] for arg in pyfuncitem._fixtureinfo.argnames}
+  Line 251:                     runner.run_test(pyfuncitem.obj, testargs)
+  Line 264: @pytest.fixture(scope="module", params=get_available_backends())
+  Line 269: @pytest.fixture
+  Line 277: @pytest.fixture
+  Line 346: @pytest.fixture(scope="session")
+  Line 351: @pytest.fixture(scope="session")
+  Line 356: @pytest.fixture
+  Line 361: @pytest.fixture
+File: ./.venv/lib/python3.13/site-packages/anyio/_core/_synchronization.py
+  Line 14: from ._testing import TaskInfo, get_current_task
+File: ./.venv/lib/python3.13/site-packages/anyio/_core/_sockets.py
+  Line 962:     If a bytestream connectable is given, it is returned unchanged.
+File: ./.venv/lib/python3.13/site-packages/anyio/_backends/_asyncio.py
+  Line 2231:     async def _run_tests_and_fixtures(
+  Line 2237:         from _pytest.outcomes import OutcomeException
+  Line 2270:                 self._run_tests_and_fixtures(receive_stream)
+  Line 2312:     def run_test(
+  Line 2313:         self, test_func: Callable[..., Coroutine[Any, Any, Any]], kwargs: dict[str, Any]
+  Line 2317:                 self._call_in_runner_task(test_func, **kwargs)
+  Line 2992:     def create_test_runner(cls, options: dict[str, Any]) -> TestRunner:
+File: ./.venv/lib/python3.13/site-packages/anyio/_backends/_trio.py
+  Line 869:     async def _run_tests_and_fixtures(self) -> None:
+  Line 892:                 self._run_tests_and_fixtures,
+  Line 932:     def run_test(
+  Line 933:         self, test_func: Callable[..., Coroutine[Any, Any, Any]], kwargs: dict[str, Any]
+  Line 935:         self._call_in_runner_task(test_func, **kwargs)
+  Line 1334:         from trio.testing import wait_all_tasks_blocked
+  Line 1339:     def create_test_runner(cls, options: dict[str, Any]) -> TestRunner:
+File: ./.venv/lib/python3.13/site-packages/anyio/streams/memory.py
+  Line 21: from .._core._testing import TaskInfo, get_current_task
+File: ./.venv/lib/python3.13/site-packages/anyio/streams/text.py
+  Line 168:         :param connectable: the bytestream endpoint to wrap
+File: ./.venv/lib/python3.13/site-packages/anyio/abc/_testing.py
+  Line 57:     def run_test(
+  Line 58:         self, test_func: Callable[..., Coroutine[Any, Any, Any]], kwargs: dict[str, Any]
+  Line 61:         Run an async test function.
+  Line 63:         :param test_func: the test function
+  Line 64:         :param kwargs: keyword arguments to call the test function with
+File: ./.venv/lib/python3.13/site-packages/anyio/abc/__init__.py
+  Line 39: from ._testing import TestRunner as TestRunner
+File: ./.venv/lib/python3.13/site-packages/anyio/abc/_streams.py
+  Line 225:         :return: a bytestream connected to the remote end
+  Line 230: #: Type alias for all connectables returning bytestreams or bytes-oriented object streams
+File: ./.venv/lib/python3.13/site-packages/anyio/abc/_sockets.py
+  Line 224:         :param message: a non-empty bytestring
+File: ./.venv/lib/python3.13/site-packages/anyio/abc/_eventloop.py
+  Line 30:     from .._core._testing import TaskInfo
+  Line 43:     from ._testing import TestRunner
+  Line 408:     def create_test_runner(cls, options: dict[str, Any]) -> TestRunner:
+File: ./.venv/lib/python3.13/site-packages/idna-3.11.dist-info/METADATA
+  Line 31: Requires-Dist: pytest >= 8.3.2 ; extra == "all"
+  Line 46: The latest versions of these standards supplied here provide
+  Line 181: * **Packages**. The latest tagged release version is published in the
+  Line 189:   as automated tests can no longer easily be run, i.e. once the Python
+  Line 192: * **Testing**. The library has a test suite based on each rule of the
+  Line 193:   IDNA specification, as well as tests that are provided as part of the
+File: ./.venv/lib/python3.13/site-packages/websockets/http11.py
+  Line 52:     Decode a bytestring for interpolating into an error message.
+File: ./.venv/lib/python3.13/site-packages/websockets/server.py
+  Line 54:             :class:`str` to test for an exact match or regular expressions
+  Line 55:             compiled by :func:`re.compile` to test against a pattern. Include
+File: ./.venv/lib/python3.13/site-packages/websockets/protocol.py
+  Line 503:         The empty bytestring :data:`~websockets.protocol.SEND_EOF` signals
+File: ./.venv/lib/python3.13/site-packages/websockets/legacy/http.py
+  Line 19:     Decode a bytestring for interpolating into an error message.
+File: ./.venv/lib/python3.13/site-packages/websockets/legacy/protocol.py
+  Line 507:             A string (:class:`str`) for a Text_ frame. A bytestring
+  Line 573:         A string (:class:`str`) is sent as a Text_ frame. A bytestring or
+  Line 581:         strings, bytestrings, or bytes-like objects to enable fragmentation_.
+  Line 1541: # client connections too and because it's easier to test together with the
+  Line 1553:     A string (:class:`str`) is sent as a Text_ frame. A bytestring or bytes-like
+File: ./.venv/lib/python3.13/site-packages/websockets/sync/connection.py
+  Line 294:             A string (:class:`str`) for a Text_ frame or a bytestring
+  Line 303:               return a bytestring (:class:`bytes`). This improves performance
+  Line 305:               JSON and you're using a JSON library that expects a bytestring.
+  Line 366:             bytestrings (:class:`bytes`) for a Binary_ frame.
+  Line 374:               and return bytestrings (:class:`bytes`). This may be useful to
+  Line 417:         A string (:class:`str`) is sent as a Text_ frame. A bytestring or
+  Line 426:         * Set ``text=True`` to send a bytestring or bytes-like object
+  Line 430:           using a JSON library that produces a bytestring.
+  Line 435:         :meth:`send` also accepts an iterable of strings, bytestrings, or
+  Line 889:             # a known length. Ignore for coverage measurement because tests
+  Line 890:             # are in test_client.py rather than test_connection.py.
+  Line 956:                         # Since we tested earlier that protocol.state was OPEN
+File: ./.venv/lib/python3.13/site-packages/websockets/sync/server.py
+  Line 414:             :class:`str` to test for an exact match or regular expressions
+  Line 415:             compiled by :func:`re.compile` to test against a pattern. Include
+File: ./.venv/lib/python3.13/site-packages/websockets/asyncio/connection.py
+  Line 280:             A string (:class:`str`) for a Text_ frame or a bytestring
+  Line 289:               return a bytestring (:class:`bytes`). This improves performance
+  Line 291:               JSON and you're using a JSON library that expects a bytestring.
+  Line 357:             bytestrings (:class:`bytes`) for a Binary_ frame.
+  Line 365:               and return bytestrings (:class:`bytes`). This may be useful to
+  Line 409:         A string (:class:`str`) is sent as a Text_ frame. A bytestring or
+  Line 418:         * Set ``text=True`` to send a bytestring or bytes-like object
+  Line 422:           using a JSON library that produces a bytestring.
+  Line 428:         strings, bytestrings, or bytes-like objects to enable fragmentation_.
+  Line 907:                     # Since we tested earlier that protocol.state was OPEN
+  Line 1114:         # a known length. Ignore for coverage measurement because tests
+  Line 1115:         # are in test_client.py rather than test_connection.py.
+  Line 1129: # client connections too and because it's easier to test together with the
+  Line 1141:     A string (:class:`str`) is sent as a Text_ frame. A bytestring or bytes-like
+File: ./.venv/lib/python3.13/site-packages/websockets/asyncio/server.py
+  Line 607:             :class:`str` to test for an exact match or regular expressions
+  Line 608:             compiled by :func:`re.compile` to test against a pattern. Include
+File: ./.venv/lib/python3.13/site-packages/typing_extensions-4.15.0.dist-info/METADATA
+  Line 35: [Documentation](https://typing-extensions.readthedocs.io/en/latest/#) –
+  Line 58: [This](https://packaging.python.org/en/latest/specifications/version-specifiers/#compatible-release)
+  Line 65: See [the documentation](https://typing-extensions.readthedocs.io/en/latest/#) for a
+File: ./.venv/lib/python3.13/site-packages/typing_extensions-4.15.0.dist-info/licenses/LICENSE
+  Line 83: analyze, test, perform and/or display publicly, prepare derivative works,
+  Line 136: royalty-free, world-wide license to reproduce, analyze, test, perform
+  Line 184: license to reproduce, analyze, test, perform and/or display publicly,
+File: ./.venv/lib/python3.13/site-packages/google/oauth2/_client.py
+  Line 162:             https://docs.python-requests.org/en/latest/api/#requests.request.
+  Line 245:             https://docs.python-requests.org/en/latest/api/#requests.request.
+File: ./.venv/lib/python3.13/site-packages/google/genai/_test_api_client.py
+  Line 18: from unittest.mock import MagicMock, patch
+  Line 19: import pytest
+  Line 25: def test_request_streamed_non_blocking(mock_request, mock_build_request):
+  Line 26:   api_client = BaseApiClient(api_key='test_api_key')
+  Line 28:   path = 'test/path'
+  Line 61: @pytest.mark.asyncio
+  Line 62: async def test_async_request(mock_async_request, mock_build_request):
+  Line 63:   api_client = ApiClient(api_key='test_api_key')
+  Line 65:   path = 'test/path'
+  Line 104: @pytest.mark.asyncio
+  Line 105: async def test_async_request_streamed_non_blocking(
+  Line 108:   api_client = ApiClient(api_key='test_api_key')
+  Line 110:   path = 'test/path'
+File: ./.venv/lib/python3.13/site-packages/google/genai/caches.py
+  Line 1190:               'display_name': 'test cache',
+  Line 1583:               'display_name': 'test cache',
+File: ./.venv/lib/python3.13/site-packages/google/genai/_replay_api_client.py
+  Line 74:   # Redact all the url parts before the resource name, so the test can work
+  Line 144:       'DEBUG (test',
+  Line 193:   """For integration testing, send recorded response or records a response."""
+File: ./.venv/lib/python3.13/site-packages/google/genai/types.py
+  Line 1944:       description="""Optional. The model name of the rank service. Format: `semantic-ranker-512@latest`""",
+  Line 1952:   """Optional. The model name of the rank service. Format: `semantic-ranker-512@latest`"""
+  Line 8868:       description="""The name of the test. This is used to derive the replay id.""",
+  Line 8872:       description="""The parameters to the test. Use pydantic models.""",
+  Line 8884:       description="""Use if you don't want to use the default replay id which is derived from the test name.""",
+  Line 8888:       description="""True if the parameters contain an unsupported union type. This test  will be skipped for languages that do not support the union type.""",
+  Line 8892:       description="""When set to a reason string, this test will be skipped in the API mode. Use this flag for tests that can not be reproduced with the real API. E.g. a test that deletes a resource.""",
+  Line 8896:       description="""Keys to ignore when comparing the request and response. This is useful for tests that are not deterministic.""",
+  Line 8903:   """The name of the test. This is used to derive the replay id."""
+  Line 8906:   """The parameters to the test. Use pydantic models."""
+  Line 8915:   """Use if you don't want to use the default replay id which is derived from the test name."""
+  Line 8918:   """True if the parameters contain an unsupported union type. This test  will be skipped for languages that do not support the union type."""
+  Line 8921:   """When set to a reason string, this test will be skipped in the API mode. Use this flag for tests that can not be reproduced with the real API. E.g. a test that deletes a resource."""
+  Line 8924:   """Keys to ignore when comparing the request and response. This is useful for tests that are not deterministic."""
+  Line 8933:   test_method: Optional[str] = Field(default=None, description="""""")
+  Line 8935:   test_table: Optional[list[TestTableItem]] = Field(
+  Line 8945:   test_method: Optional[str]
+  Line 8951:   test_table: Optional[list[TestTableItemDict]]
+  Line 10278:       latest request.
+  Line 10303:       latest request.
+File: ./.venv/lib/python3.13/site-packages/google/genai/client.py
+  Line 82:   """Configuration options that change client network behavior when testing."""
+  Line 133:       This is typically used when running test code.
+  Line 192:          of the client. This is typically used when running test code.
+File: ./.venv/lib/python3.13/site-packages/google/genai/_automatic_function_calling_util.py
+  Line 76:       # see test case test_generic_alias_complex_array_with_default_value
+File: ./.venv/lib/python3.13/site-packages/google/auth/aws.py
+  Line 37: .. _AWS Signature Version 4: https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  Line 38: .. _AWS STS GetCallerIdentity: https://docs.aws.amazon.com/STS/latest/APIReference/API_GetCallerIdentity.html
+  Line 62: # https://docs.aws.amazon.com/general/latest/gr/sigv4-create-string-to-sign.html
+  Line 79:     https://docs.aws.amazon.com/general/latest/gr/signature-version-4.html
+  Line 102:         https://docs.aws.amazon.com/general/latest/gr/sigv4_signing.html
+  Line 165:     https://docs.aws.amazon.com/general/latest/gr/sigv4-create-canonical-request.html
+  Line 215:     https://docs.aws.amazon.com/general/latest/gr/sigv4-calculate-signature.html
+  Line 285:     # https://github.com/boto/botocore/blob/879f8440a4e9ace5d3cf145ce8b3d5e5ffb892ef/tests/unit/auth/aws4_testsuite/get-header-value-trim.req
+  Line 301:     # https://docs.aws.amazon.com/general/latest/gr/sigv4-create-canonical-request.html
+  Line 315:     # https://docs.aws.amazon.com/general/latest/gr/sigv4-create-string-to-sign.html
+  Line 323:     # https://docs.aws.amazon.com/general/latest/gr/sigv4-calculate-signature.html
+  Line 331:     # https://docs.aws.amazon.com/general/latest/gr/sigv4-add-signature-to-request.html
+  Line 424:         # https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html
+  Line 642:                         "region_url": "http://169.254.169.254/latest/meta-data/placement/availability-zone",
+  Line 643:                         "url": "http://169.254.169.254/latest/meta-data/iam/security-credentials",
+  Line 644:                         imdsv2_session_token_url": "http://169.254.169.254/latest/api/token"
+File: ./.venv/lib/python3.13/site-packages/google/auth/jwt.py
+  Line 226:     latest = exp + clock_skew_in_seconds
+  Line 227:     if latest < now:
+  Line 228:         raise exceptions.InvalidValue("Token expired, {} < {}".format(latest, now))
+File: ./.venv/lib/python3.13/site-packages/google/auth/transport/urllib3.py
+  Line 26: # http://urllib3.readthedocs.io/en/latest/user-guide.html\
+File: ./.venv/lib/python3.13/site-packages/google/auth/transport/_mtls_helper.py
+  Line 196:     # and we want to gracefully fallback to testing other mTLS configurations
+File: ./.venv/lib/python3.13/site-packages/google_genai-1.12.1.dist-info/METADATA
+  Line 1101:         display_name='test cache',
+  Line 1160:         epoch_count=1, tuned_model_display_name='test_dataset_examples model'
+File: ./.venv/lib/python3.13/site-packages/google_genai-1.12.1.dist-info/RECORD
+  Line 9: google/genai/_test_api_client.py,sha256=XNOWq8AkYbqInv1aljNGlFXsv8slQIWTYy_hdcCetD0,4797
+File: ./.venv/lib/python3.13/site-packages/requests/structures.py
+  Line 24:     testing is case insensitive::
+File: ./.venv/lib/python3.13/site-packages/requests/utils.py
+  Line 103:         for test in proxyOverride:
+  Line 104:             if test == "<local>":
+  Line 107:             test = test.replace(".", r"\.")  # mask dots
+  Line 108:             test = test.replace("*", r".*")  # change glob sequence
+  Line 109:             test = test.replace("?", r".")  # change glob char
+  Line 110:             if re.match(test, host, re.I):
+  Line 309:     """Take an object and test to see if it can be represented as a
+  Line 336:     """Take an object and test to see if it can be represented as a
+  Line 482:     :param content: bytestring to extract encodings from.
+  Line 987:     # netloc and path. Due to a lack of tests on the original defect, this is
+File: ./.venv/lib/python3.13/site-packages/requests/models.py
+  Line 162:                     # Don't call str() on bytestrings: in Py3 it all goes wrong.
+  Line 415:         #: as this will include the bytestring indicator (b'')
+File: ./.venv/lib/python3.13/site-packages/requests/sessions.py
+  Line 424:         #: Only set this to `False` for testing.
+  Line 560:             may be useful during local development or testing.
+File: ./.venv/lib/python3.13/site-packages/httpx-0.28.1.dist-info/METADATA
+  Line 115: * 100% test coverage.
+File: ./.venv/lib/python3.13/site-packages/httpx/_urlparse.py
+  Line 317:     # with components that are plain ASCII bytestrings.
+  Line 335:     # The parsed ASCII bytestrings are our canonical form.
+File: ./.venv/lib/python3.13/site-packages/httpx/_urls.py
+  Line 145:         The URL userinfo as a raw bytestring.
+  Line 360:         url = httpx.URL("https://www.example.com/test")
+File: ./.venv/lib/python3.13/site-packages/httpx/_transports/wsgi.py
+  Line 71:        such as testing the content of a client 500 response.
+File: ./.venv/lib/python3.13/site-packages/httpx/_transports/asgi.py
+  Line 81:        such as testing the content of a client 500 response.
+File: ./.venv/lib/python3.13/site-packages/annotated_types-0.7.0.dist-info/METADATA
+  Line 280: We intend to not be prescriptive as to _how_ the metadata and constraints are used, but as an example of how one might parse constraints from types annotations see our [implementation in `test_main.py`](https://github.com/annotated-types/annotated-types/blob/f59cf6d1b5255a0fe359b93896759a180bec30ae/tests/test_main.py#L94-L103).
+File: ./.venv/lib/python3.13/site-packages/annotated_types-0.7.0.dist-info/RECORD
+  Line 9: annotated_types/test_cases.py,sha256=zHFX6EpcMbGJ8FzBYDbO56bPwx_DYIVSKbZM-4B3_lg,6421
+File: ./.venv/lib/python3.13/site-packages/cryptography-46.0.6.dist-info/METADATA
+  Line 31: Requires-Dist: cryptography-vectors==46.0.6 ; extra == 'test'
+  Line 32: Requires-Dist: pytest>=7.4.0 ; extra == 'test'
+  Line 33: Requires-Dist: pytest-benchmark>=4.0 ; extra == 'test'
+  Line 34: Requires-Dist: pytest-cov>=2.10.1 ; extra == 'test'
+  Line 35: Requires-Dist: pytest-xdist>=3.5.0 ; extra == 'test'
+  Line 36: Requires-Dist: pretend>=0.7 ; extra == 'test'
+  Line 37: Requires-Dist: certifi>=2024 ; extra == 'test'
+  Line 38: Requires-Dist: pytest-randomly ; extra == 'test-randomorder'
+  Line 42: Requires-Dist: pyenchant>=3 ; extra == 'docstest'
+  Line 43: Requires-Dist: readme-renderer>=30.0 ; extra == 'docstest'
+  Line 44: Requires-Dist: sphinxcontrib-spelling>=7.3.1 ; extra == 'docstest'
+  Line 46: Requires-Dist: ruff>=0.11.11 ; extra == 'pep8test'
+  Line 47: Requires-Dist: mypy>=1.14 ; extra == 'pep8test'
+  Line 48: Requires-Dist: check-sdist ; extra == 'pep8test'
+  Line 49: Requires-Dist: click>=8.0.1 ; extra == 'pep8test'
+  Line 52: Provides-Extra: test
+  Line 53: Provides-Extra: test-randomorder
+  Line 55: Provides-Extra: docstest
+  Line 57: Provides-Extra: pep8test
+  Line 70: Project-URL: changelog, https://cryptography.io/en/latest/changelog/
+  Line 77:     :alt: Latest Version
+  Line 79: .. image:: https://readthedocs.org/projects/cryptography/badge/?version=latest
+  Line 81:     :alt: Latest Docs
+  Line 135: .. _`the installation documentation`: https://cryptography.io/en/latest/installation/
+  Line 138: .. _`security reporting`: https://cryptography.io/en/latest/security/
+File: ./.venv/lib/python3.13/site-packages/cryptography-46.0.6.dist-info/RECORD
+  Line 47: cryptography/hazmat/bindings/_rust/test_support.pyi,sha256=PPhld-WkO743iXFPebeG0LtgK0aTzGdjcIsay1Gm5GE,757
+File: ./.venv/lib/python3.13/site-packages/pycparser-3.0.dist-info/METADATA
+  Line 26: .. image:: https://github.com/eliben/pycparser/workflows/pycparser-tests/badge.svg
+  Line 56: * Automatic unit-test discovery
+  Line 60: <https://cffi.readthedocs.io/en/latest/>`_ library, which uses it to parse the
+  Line 105: **pycparser** is being tested with modern versions of Python on
+  Line 225: tests/:
+  Line 226:   Unit tests.
+File: ./.venv/lib/python3.13/site-packages/cffi/verifier.py
+  Line 220: _FORCE_GENERIC_ENGINE = False      # for tests
+File: ./.venv/lib/python3.13/site-packages/cffi/commontypes.py
+  Line 43:         "http://cffi.readthedocs.io/en/latest/cdef.html#ffi-cdef-limitations "
+File: ./.venv/lib/python3.13/site-packages/cffi/cparser.py
+  Line 332:         csourcelines.append('')   # see test_missing_newline_bug
+  Line 762:         # structs.  See test_struct_with_two_usages.
+  Line 985:                 continue   # fix for test_anonymous_enum_include
+File: ./.venv/lib/python3.13/site-packages/cffi/_imp_emulation.py
+  Line 8:     # Note that this is used only for tests or for the old ffi.verify().
+File: ./.venv/lib/python3.13/site-packages/cffi/api.py
+  Line 43:         select a non-default backend, mostly for tests.
+  Line 744:         # Else, it's a lock.  Acquire it to serialize the following tests.
+File: ./.venv/lib/python3.13/site-packages/cffi/recompiler.py
+  Line 1476: # Aaargh.  Distutils is not tested at all for the purpose of compiling
+File: ./.venv/lib/python3.13/site-packages/cffi/model.py
+  Line 582:     # CTypesBackend (or some FakeBackend class during tests)
+File: ./.venv/lib/python3.13/site-packages/cffi/vengine_cpy.py
+  Line 350:             # otherwise test_autofilled_struct_as_argument fails
+File: ./.venv/lib/python3.13/site-packages/pyasn1-0.6.3.dist-info/METADATA
+  Line 13: Project-URL: Changelog, https://pyasn1.readthedocs.io/en/latest/changelog.html
+  Line 207: [documentation](https://pyasn1.readthedocs.io/en/latest/pyasn1/contents.html),
+  Line 216: BSD [license](https://pyasn1.readthedocs.io/en/latest/license.html). Source code is freely
+File: ./.venv/lib/python3.13/site-packages/websockets-15.0.1.dist-info/METADATA
+  Line 35: |licence| |version| |pyversions| |tests| |docs| |openssf|
+  Line 46: .. |tests| image:: https://img.shields.io/github/checks-status/python-websockets/websockets/main?label=tests
+  Line 47:    :target: https://github.com/python-websockets/websockets/actions/workflows/tests.yml
+  Line 118: 1. **Correctness**: ``websockets`` is heavily tested for compliance with
+File: ./.venv/lib/python3.13/site-packages/typing_inspection/introspection.py
+  Line 262:         y: InitVar[str] = 'test'
+  Line 376:         x: ClassVar = 'test'
+File: ./.venv/lib/python3.13/site-packages/urllib3/response.py
+  Line 1322:         :class:`http.client.HTTPResponse` object. We do this by testing for
+File: ./.venv/lib/python3.13/site-packages/urllib3/connection.py
+  Line 76: # (ie test_recent_date is failing) update it to ~6 months before the current date.
+  Line 1065:         "https://urllib3.readthedocs.io/en/latest/advanced-usage.html"
+  Line 1095:     """Returns the URL from a given connection. This is mainly used for testing and logging."""
+File: ./.venv/lib/python3.13/site-packages/urllib3/connectionpool.py
+  Line 212:         # These are mostly for testing and debugging purposes.
+  Line 1101:                     "https://urllib3.readthedocs.io/en/latest/advanced-usage.html"
+  Line 1166:     """Returns the URL from a given connection pool. This is mainly used for testing and logging."""
+File: ./.venv/lib/python3.13/site-packages/urllib3/util/url.py
+  Line 250:         # Will return a single character bytestring
+File: ./.venv/lib/python3.13/site-packages/urllib3/util/ssl_.py
+  Line 455:         # Note: This branch of code and all the variables in it are only used in tests.
+File: ./.venv/lib/python3.13/site-packages/urllib3/util/connection.py
+  Line 24: # library test suite. Added to its signature is only `socket_options`.
+File: ./.venv/lib/python3.13/site-packages/urllib3/contrib/pyopenssl.py
+  Line 9: * `pyOpenSSL`_ (tested with 16.0.0)
+File: ./.venv/lib/python3.13/site-packages/urllib3/contrib/socks.py
+  Line 54:             "https://urllib3.readthedocs.io/en/latest/advanced-usage.html#socks-proxies"
+File: ./.venv/lib/python3.13/site-packages/urllib3/contrib/emscripten/fetch.py
+  Line 490:             message += " Worker or Blob classes are not available in this environment."  # Defensive: this is always False in browsers that we test in
+File: ./.venv/lib/python3.13/site-packages/urllib3/http2/__init__.py
+  Line 38:     # TODO: Offer 'http/1.1' as well, but for testing purposes this is handy.
+File: ./.venv/lib/python3.13/site-packages/urllib3/http2/probe.py
+  Line 66:         """This function is for testing purposes only. Gets the current state of the probe cache"""
+  Line 71:         """This function is for testing purposes only. Reset the cache values"""
+File: ./.venv/lib/python3.13/site-packages/pydantic_core/core_schema.py
+  Line 4164: # to update this, call `pytest -k test_core_schema_type_literal` and copy the output
+  Line 4224: # to update this, call `pytest -k test_all_errors` and copy the output
+File: ./.venv/lib/python3.13/site-packages/pydantic_core/_pydantic_core.pyi
+  Line 551:     A URL type, internal logic uses the [url rust crate](https://docs.rs/url/latest/url/) originally developed
+  Line 597:     Internal URL logic uses the [url rust crate](https://docs.rs/url/latest/url/) originally developed
